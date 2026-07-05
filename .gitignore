@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# MEC Scholarship Analysis Data
+mec_scholarship_analysis/data/nouniversidades/
+mec_scholarship_analysis/data/universidades/
+mec_scholarship_analysis/mec.pbix
+mec_scholarship_analysis/scripts/es.ipynb
